@@ -1,0 +1,2 @@
+### Part 1 – Setup Maven Project in Eclipse
+Question 14: Looking at the project view for the maven-demo, there are two directories src/main and src/test, maven dependencies, target folder, pom.xml, and a readme file. Inside src/main is a java file called ConsoleApp and inside src/test is a java file called SampleTest. Question 15: The key sections of the pom.xml file are project, groupId, artifactId, properties, artifact ids, executions, and dependencies. 
